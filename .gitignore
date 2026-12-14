@@ -4,12 +4,6 @@ build/
 gradle-app.setting
 .gradletasknamecache
 
-# Include Gradle Wrapper
-!gradle/wrapper/gradle-wrapper.jar
-!gradle/wrapper/gradle-wrapper.properties
-!gradlew
-!gradlew.bat
-
 # Compiled class files
 *.class
 
@@ -24,6 +18,9 @@ gradle-app.setting
 *.zip
 *.tar.gz
 *.rar
+
+# Last match wins, so this must come after *.jar.
+!gradle/wrapper/gradle-wrapper.jar
 
 # IDE - IntelliJ IDEA
 .idea/
